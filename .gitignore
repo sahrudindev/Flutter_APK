@@ -1,0 +1,17 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# ContrakAPI - Root .gitignore
+# ═══════════════════════════════════════════════════════════════════════════
+
+# Flutter SDK - DO NOT COMMIT (1GB+)
+flutter/
+flutter.zip
+
+# Other large files
+*.zip
+*.tar.gz
+*.rar
+
+# General
+.DS_Store
+Thumbs.db
+*.log
